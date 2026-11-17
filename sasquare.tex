@@ -695,7 +695,7 @@ We will be using the Modulo function. It is a function that returns the remainde
                 &= X(b + 1) \\
                 &= (n-1)(b + 1) \\
                 &= (b + 1)(n - 1) \\
-            D &= \{ (b+1)(n-1) : n = 1, \dots, b) \} \\
+            D &= \{ (b+1)(n-1) : n = 1, \dots, b \} \\
             \\
             \operatorname{D}(5,1) &= (5+1)(1 - 1) =  0 \\
             \operatorname{D}(5,2) &= (5+1)(2 - 1) =  6 \\
@@ -741,7 +741,7 @@ We will be using the Modulo function. It is a function that returns the remainde
         \caption{An anti-diagonal is highlighted in a 5-square matrix} \label{fig:antidiagonal}
     \end{figure}
 
-    To enumerate the cell indices within the anti-diagonal, we shall use the function $\operatorname{A}$ for finding the nth cell of the anti-diagonal. We get the function $\operatorname{A}$ using the $\operatorname{i}$ function (see Chapter \ref{intersection}) where $r = b - c + 1$, then we replace $c$ with $n$; let $n$ be the nth cell of the slant. For this example, we will find the antidiagonal cell indices in a 5-square. In function $\operatorname{A}, $The expression $b(b - c)$ signifies the start of the ascension in the antidiagonal slant whilst the whole equation means the antidiagonal ascending step done $n$ times.
+    To enumerate the cell indices within the anti-diagonal, we shall use the function $\operatorname{A}$ for finding the nth cell of the anti-diagonal. We get the function $\operatorname{A}$ using the $\operatorname{i}$ function (see Chapter \ref{intersection}) where $r = b - c + 1$, then we replace $c$ with $n$; let $n$ be the nth cell of the slant. For this example, we will find the antidiagonal cell indices in a 5-square. In function $\operatorname{A}$, the expression $b(b - c)$ signifies the start of the ascension in the antidiagonal slant whilst the whole equation means the antidiagonal ascending step done $n$ times.
     \begin{equation}
         \begin{split}
             \operatorname{i}(b,r,c) &= b(r-1)+(c-1) \\
@@ -766,7 +766,7 @@ We will be using the Modulo function. It is a function that returns the remainde
     \section{The Off-diagonal Cells} \label{offdiagonal_cells}
     The \textbf{off-diagonal cells} are the cells not found in the main diagonal. There are two kinds of off-diagonal cells: the \textbf{superdiagonal} and the \textbf{subdiagonal} cells. The superdiagonal cells are above and right of the main diagonal whilst the subdiagonal cells are below and left the main diagonal.
 
-    Superdiagonal cells has their column index lower than their row index whilst subdiagonal cells have their column index greater than their row index. Using the intersection difference function (see Section \ref{intersection_diff}), we can determine if a cell belongs to the main diagonal, is a superdiagonal cell, or is a subdiagonal cell. Given that $n$ is a cell index:
+    Superdiagonal cells has their column index greater than their row index whilst subdiagonal cells have their column index lower than their row index. Using the intersection difference function (see Section \ref{intersection_diff}), we can determine if a cell belongs to the main diagonal, is a superdiagonal cell, or is a subdiagonal cell. Given that $n$ is a cell index:
     \begin{itemize}
         \item If $\delta(b,n) > 0$, it is a subdiagonal cell.
         \item If $\delta(b,n) < 0$, it is a superdiagonal cell.
@@ -855,7 +855,7 @@ We will be using the Modulo function. It is a function that returns the remainde
         \caption{The highlighted off-diagonal cells in two matrices.} \label{fig:offdiagonal_cells}
     \end{figure}
 
-    In Figure \ref{fig:offdiagonal_cells}, the cells highlighted with a light shade of gray are the superdiagonal cells. The rest of the highlighted cells are the subdiagonal cells. The unhighlighted cells are the diagonal cells. The left matrix has elements where $i_{n}b = \delta(b,n)$ where $n$ is the cell index and $b$ is the base of the square.
+    In Figure \ref{fig:offdiagonal_cells}, the cells highlighted with a light shade of gray are the superdiagonal cells. The rest of the highlighted cells are the subdiagonal cells. The unhighlighted cells are the diagonal cells. The right matrix has elements where $i_{n}b = \delta(b,n)$ where $n$ is the cell index and $b$ is the base of the square.
 
     \section{The Anti-offdiagonal Cells}
     The \textbf{anti-offdiagonal cells} are the cells not found in the anti-diagonal. Like the off-diagonal cells, there are two kinds of anti-offdiagonal cells: the \textbf{anti-superdiagonal} and the \textbf{anti-subdiagonal} cells. The anti-superdiagonal cells are above and left of the anti-diagonal whilst the anti-subdiagonal cells are below and right of the anti-diagonal.
@@ -950,7 +950,7 @@ We will be using the Modulo function. It is a function that returns the remainde
         \end{minipage}
         \caption{The highlighted anti-offdiagonal cells in two matrices.} \label{fig:antioffdiagonal_cells}
     \end{figure}
-    In Figure \ref{fig:antioffdiagonal_cells}, the cells highlighted with a light shade of gray are the anti-superdiagonal cells. The rest of the highlighted cells are the anti-subdiagonal cells. The unhighlighted cells are the anti-diagonal cells. The left matrix has elements where $i_{n}b = \sigma(b,n)$ where $n$ is the cell index and $b$ is the base of the square.
+    In Figure \ref{fig:antioffdiagonal_cells}, the cells highlighted with a light shade of gray are the anti-superdiagonal cells. The rest of the highlighted cells are the anti-subdiagonal cells. The unhighlighted cells are the anti-diagonal cells. The right matrix has elements where $i_{n}b = \sigma(b,n)$ where $n$ is the cell index and $b$ is the base of the square.
     \newpage
 
     \chapter{The Slant Indices} \label{slant_indices}
