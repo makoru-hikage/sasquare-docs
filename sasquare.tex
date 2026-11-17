@@ -1067,10 +1067,10 @@ We will be using the Modulo function. It is a function that returns the remainde
         K = \{ d_{x,o}b : 1 \leq o \leq n(d_{x,*}b) \}
     \end{equation}
 
-    To enumerate the cells of an ascending slant, we shall add the results of function $w$ (see Section \ref{u_and_w}) to $(o-1)(b-1)$. This enumerates the anti-diagonal cells (see Section \ref{antidiagonal}).
+    To enumerate the cells of an ascending slant, we shall subtract $(o-1)(b-1)$ from the results of function $w$ (see Section \ref{u_and_w}). This enumerates the anti-diagonal cells (see Section \ref{antidiagonal}).
     \begin{equation}
         \begin{split}
-            d'_{x,o}b &= w(b,x) \\
+            d'_{x,o}b &= w(b,x) - (o-1)(b-1) \\
                 &= b(x - 1) - \left\lfloor \frac{x}{b} \right\rfloor(x - b)(b - 1) - (o-1)(b-1)
         \end{split}
     \end{equation}
@@ -1084,7 +1084,7 @@ We will be using the Modulo function. It is a function that returns the remainde
     To find the diagonal index of $i_{16}$, we shall first find its intersection difference.
     \begin{equation*}
         \begin{split}
-            \delta(b,n) &= \left\lfloor \frac{16}{5} \right\rfloor - (n\bmod b)\\
+            \delta(b,n) &= \left\lfloor \frac{n}{b} \right\rfloor - (n\bmod b)\\
             \delta(5,16) &= \left\lfloor \frac{16}{5} \right\rfloor - (16\bmod 5)\\
                 &= 3 - 1\\
             \delta(5,16) &= 2\\
@@ -1113,7 +1113,7 @@ We will be using the Modulo function. It is a function that returns the remainde
     There are 3 cells in descending slant 3. To list the indices of each cell, we will use a set builder notation.
     \begin{equation*}
         \begin{split}
-            d_{3,*}5 &= \{ d_{x,o}b : 1 \leq o \leq n(d_{x,*}b) \} \\
+            d_{x,*}b &= \{ d_{x,o}b : 1 \leq o \leq n(d_{x,*}b) \} \\
             d_{3,*}5 &= \{ d_{3,o}5 : 1 \leq o \leq 3 \} \\
         \end{split}
     \end{equation*}
@@ -1187,21 +1187,21 @@ We will be using the Modulo function. It is a function that returns the remainde
     There are 5 cells in antidiagonal slant 5. To list the indices of each cell, we will use a set builder notation.
     \begin{equation*}
         \begin{split}
-            d'_{x,*}5 &= \{ d'_{x,o}b : 1 \leq o \leq n(d'_{x,*}b) \} \\
+            d'_{x,*}b &= \{ d'_{x,o}b : 1 \leq o \leq n(d'_{x,*}b) \} \\
             d'_{5,*}5 &= \{ d'_{5,o}5 : 1 \leq o \leq 5 \} \\
         \end{split}
     \end{equation*}
     Since there are only 5 cells in the slant, we will enumerate up to the 5th cell of antidiagonal slant 5. First we will find the starting cell of our slant.
     \begin{equation*}
         \begin{split}
-            w(5,5) &= b(5 - 1) - \left\lfloor \frac{5}{5} \right\rfloor(5 - 5)(5 - 1) = 20 \\
+            w(5,5) &= 5(5 - 1) - \left\lfloor \frac{5}{5} \right\rfloor(5 - 5)(5 - 1) = 20 \\
             d'_{x,o}b &= b(x - 1) - \left\lfloor \frac{x}{b} \right\rfloor(x - b)(b - 1) - (o-1)(b-1) \\
             d'_{x,o}b &= 20 - (o-1)(b-1) \\
-            d'_{5,1}b &= 20 - (1-1)(5-1) = 20 \\
-            d'_{5,2}b &= 20 - (2-1)(5-1) = 16\\
-            d'_{5,3}b &= 20 - (3-1)(5-1) = 12\\
-            d'_{5,4}b &= 20 - (4-1)(5-1) = 8\\
-            d'_{5,5}b &= 20 - (5-1)(5-1) = 4\\
+            d'_{5,1}5 &= 20 - (1-1)(5-1) = 20 \\
+            d'_{5,2}5 &= 20 - (2-1)(5-1) = 16\\
+            d'_{5,3}5 &= 20 - (3-1)(5-1) = 12\\
+            d'_{5,4}5 &= 20 - (4-1)(5-1) = 8\\
+            d'_{5,5}5 &= 20 - (5-1)(5-1) = 4\\
             d'_{5,*}5 &= \{20, 16, 12, 8, 4\}
         \end{split}
     \end{equation*}
